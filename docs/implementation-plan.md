@@ -20,8 +20,8 @@
 
 ## Fase 2 — Banco, Auth e perfil
 
-- [ ] Criar schemas Supabase e migrations para perfil, preferências, enums e RLS.
-- [ ] Implementar clientes SSR, login, registro, recuperação e proteção de rota.
+- [x] Criar schemas Supabase e migrations para perfil, preferências, enums e RLS.
+- [x] Implementar clientes SSR, login, registro, recuperação e proteção de rota.
 - [ ] Criar onboarding de perfil, privacidade, cidade e distâncias.
 
 ## Fase 3 — Grupos e memberships
